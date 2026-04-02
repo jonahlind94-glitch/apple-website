@@ -1,0 +1,24 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: background var(--transition), transform var(--transition);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--color-green);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-1px);
+}

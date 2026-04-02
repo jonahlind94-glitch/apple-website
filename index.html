@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apple</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <section class="banner" style="background-image: url('images/hero.jpg');">
+    <div class="banner-overlay"></div>
+    <div class="container banner-content">
+      <h1 class="banner-title">Welcome to Apple</h1>
+      <p class="banner-subtitle">
+        Innovative technology<br>
+        that changes everything.
+      </p>
+      <a href="#discover-section" class="btn btn-primary">Discover now</a>
+    </div>
+  </section>
+
+  <section class="collections" id="collections">
+    <div class="container">
+      <h2 class="collections-title">Our Collections</h2>
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card-image">
+            <img src="images/iphone.jpg" alt="iPhone & Mac"/>
+          </div>
+          <div class="card-label">iPhone &amp;<br>Mac</div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="images/values.jpg" alt="Our Values"/>
+          </div>
+          <div class="card-label">Our<br>Values</div>
+        </div>
+
+        <div class="card card-wide">
+          <div class="card-image">
+            <img src="images/deals.jpg" alt="Offers & Promotions"/>
+          </div>
+          <div class="card-label">Offers &amp; Promotions</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="green-separator"></div>
+
+  <section class="discover-section" id="discover-section">
+    <div
+      data-tf-widget="HGpVqDju"
+      data-tf-opacity="0"
+      data-tf-iframe-props="title=Apple Newsletter"
+      data-tf-medium="snippet"
+      style="width:100%; height:500px;">
+    </div>
+    <script src="//embed.typeform.com/next/embed.js"></script>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Copyright &copy; 2026 Apple Inc. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Legal</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+      anchor.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
